@@ -18,3 +18,9 @@ This whole tutorial explains more about the basics and theory about:<br>
 4. End Points _(get, post, put, delete)_<br>
 For the software required, the tutor prefers using the WampServer that acts like xampp, but I myself personally using the XAMPP to run my PHP, and already used it for 10+ years since my college term.<br>
 For the code on this tutorial, just requires to set-up the core/initialize.php and includes/config.php directory, with empty code.  Until here, you're set.
+
+### Part 2: PHP REST API Tutorial (Step by Step) 2 - Setting up the Project
+*URL Tutorial Video Link:* https://www.youtube.com/watch?v=RM6qVRLwMME&list=PLS1QulWo1RIYWjdoEC1WbT8W3XGGWVXfW&index=3 <br>
+*Branch:* part2_continueSettingUp<br>
+
+Between minute 00:00 - 03:38, the tutor reads a Github REST API Docs in https://developer.github.com/v3/ link, that when you enter the link, you will automatically proceeds to this https://docs.github.com/en/rest link _since I type this README documentation in 17 April 2026_.
