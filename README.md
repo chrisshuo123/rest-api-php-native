@@ -1,0 +1,14 @@
+# Introduction
+This repository I create to showcase my ability in creating REST API from PHP Native, start from the bottom to the top.  Through this process, I learn creating PHP REST API Tutorial from 'ProgrammingKnowledge' which you can find it from his YouTube https://www.youtube.com/watch?v=2EJ03wM0erI&list=PLS1QulWo1RIYWjdoEC1WbT8W3XGGWVXfW.<br>
+On every section according to the tutorial, I'll be adjusting the content with the Git Branch, that someday may help to re-learn PHP REST API whenever needed.  This tutorial's version tag will be set to version 0 as alpha version.<br>
+After this tutorial process ends, I'll be making this repository as a continuous personal project, starting with version tag 1.<br>
+
+## Full Tutorial
+*Reference:* https://www.youtube.com/@ProgrammingKnowledge , _search 'PHP REST API Tutorial'_.<br><br>
+
+In this whole tutorial, I'll just explain on the technical & programming side rather than full theory explanation, where you can learn more about the theory & concepts more within the *URL Video Tutorial* on each sections below.  If there's some theory specified, I'll just mention without being verbose.  Let's jump right away on the tutorial below.
+
+### Part 1: PHP REST API Tutorial (Step by Step) 1 - What is a REST API + Project Setup.
+*URL Tutorial Video Link:* https://www.youtube.com/watch?v=2EJ03wM0erI&list=PLS1QulWo1RIYWjdoEC1WbT8W3XGGWVXfW <br>
+*Branch:* part1_projectSetup<br>
+This whole tutorial explains more about the basics and theory about REST API.  For the code on this tutorial, just requires to set-up the core/initialize.php and includes/config.php directory, with empty code.  Until here, you're set.
